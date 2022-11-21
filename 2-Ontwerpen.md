@@ -15,3 +15,5 @@ Hier had ik het idee om een map te maken met een pad naar semester 2. Er zijn oo
 ## Schets 3 
 ![IMG_9339](https://user-images.githubusercontent.com/106411511/203038104-b14b7c92-e8ee-49fa-b2d4-00134d946081.JPG)
 
+Ik heb hier een bordspel. De trappen zijn de shortcuts van de dingen die ik al heb geleerd bij mijn vorige opleiding, dus heb ik een voorsprong. De valkuilen zijn de slangen, hier heb ik vooral het ziek worden en het overlappen van mijn werkrooster. 
+
