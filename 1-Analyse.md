@@ -13,6 +13,10 @@
 ## De valkuilen
 
 1. Minder motivatie krijgen door een winterdip
-2. Werk rooster dat soms een overlap heeft met school  
+2. Werk rooster dat soms een overlap heeft met school
+
+## Pluspunten
+1. Ik heb wel al voorkennis op meerdere gebieden vanwege mijn mediavormgeving opleiding
+2. Communiceren en samenwerken gaat voor mij makkelijk vanwege ervaringen op werk  
 
 ![IMG_9345](https://user-images.githubusercontent.com/106411511/203043714-e79d6f27-b9a2-4334-964e-64ac59e6b89e.JPG)
